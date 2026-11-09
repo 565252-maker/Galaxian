@@ -1,0 +1,1622 @@
+fileFormatVersion: 2
+guid: 0632a8e654219734c9b05529540389ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8769888096807164821
+    second: Arcade - Galaxian - Miscellaneous - General Sprites_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64e1e5ad391b4680800000000000000
+      internalID: -8769888096807164821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a71971ecd329a4982d61cdb650af1b
+      internalID: 922267390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79849960dd786e4da7c4002e2d2d3e9
+      internalID: 1029841625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 183
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d99fe765da0b4d40ab560613772c30b
+      internalID: -539599906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 183
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 388ac71aa9e63144fba878142b748325
+      internalID: 1196417756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 183
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb5ed5b449163f344b8989c5ea94b3cd
+      internalID: -418812280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09bba73f81750d9408dd1374c75e92b6
+      internalID: -1374402956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0640dd90dc2148d448145df843c77681
+      internalID: 2133977437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93914e4b790caa4993cd118fee99da3
+      internalID: -696967480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9fdaa9d8dc0a714291cf0223e13604c
+      internalID: -1859647139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71d63a4436c4d1b4bba987987a7c2632
+      internalID: 1920350288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 176
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76666f944f72f8d4d9b519c5a9461d80
+      internalID: -1422693092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6544a1d774b7e574eb848c7b84467032
+      internalID: -527777033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09287bac9f2b934468ec20f74c3a661e
+      internalID: -679648973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65168cf948ba8bb44a02e0a5eda47c66
+      internalID: 367259616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 167
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f433ecf13e988c94fa2f8fe63dbce8ec
+      internalID: 1561357136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 167
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87861eb8537ef864eab2066d39291478
+      internalID: -245458392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 167
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8a0cb8b5d76dff4cb44a54a5586448a
+      internalID: 1948821822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d986b960589ab44195b7e0bb6dccdd3
+      internalID: -531377364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01019c95c4d8634498522dac41b14ab8
+      internalID: -1971946315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6967ec83b91ce9849a006589856f2141
+      internalID: -65417968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b259834810f0d9c4a95b5a87acf4aab3
+      internalID: 1302683158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fc4fd29239ca1f478d26bc16c1f026a
+      internalID: 1134579624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 159
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d2af27a94da654f9e5f5c0a19d997e
+      internalID: -1680194798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e59f8104e8829ca48b90b7b67bb9fe7a
+      internalID: -1377501337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_25
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d66cb26f353c956439ec262113bd483d
+      internalID: -1148029508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_26
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e6fabf50e04ca41bbfa4e5d4809c3a
+      internalID: -1145663852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_27
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 150
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c757600d87ff344afa0d66ec1d1bc2
+      internalID: -87083929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_28
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 150
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02eddab4619c564680601d565b93167
+      internalID: -465803056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_29
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 150
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31fcdf482ee5be1458b5e7bda24539c9
+      internalID: -595241042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_30
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a4867d1e830b1479f134f86c37245a
+      internalID: -1656208982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_31
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819df63962e15bc468ffb2c4f8d08ec2
+      internalID: 707413135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_32
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95646cbf60539984494aa27fb21b3eb4
+      internalID: -1453877956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_33
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d530bec210c088f42a0f65f738ea969a
+      internalID: 1629401265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_34
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c7d75140dec7554f9b5caf527aa5af7
+      internalID: -914887340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_35
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12e1a84fd888eb4cabaa97ac8a35758
+      internalID: 1172646297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_36
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 125
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d1c934d8c748a640a14c1d151f8b8da
+      internalID: 923831470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_37
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 125
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a673cacc5e16d14e873439bb9914556
+      internalID: -28706763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_38
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 125
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c6e3c72a4bcd94fb6d0cb0639e9019
+      internalID: -1082979888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_39
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 125
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46fd47d9f83731047a5e5725335bdb20
+      internalID: 1116121515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_40
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 125
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39bb778307e51a4408adb33d6dab00e9
+      internalID: -820964279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_41
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 125
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b482950597028346818d1ece32543e0
+      internalID: 1123216171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_42
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 125
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd5ccf0d6ac0f947ba76e8dd6871430
+      internalID: -1883656408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39a6d04be82e82740987a0bc763dc762
+      internalID: 1010965334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_49
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988b48a073ffe1e4382a980c19be7315
+      internalID: -1833768940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_50
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 106
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db30f02826b3a214a9e3d9565714cf6f
+      internalID: -370211564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_51
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a64031ca7aef34bb346c5484d55346
+      internalID: 1669216355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_52
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f964bc5e7bdf6498cb994a1aeca86c
+      internalID: 583990223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_53
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4db808d03eff3254fa8a3d05d886d8d8
+      internalID: 1984441417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_54
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9092b0a4c8e0e845bffc035ec287d38
+      internalID: -1990345870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_55
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c315ec27d40a7f34db648004404ce633
+      internalID: 934435252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_56
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97f590a233d20049b5fbbe65e1a0ebd
+      internalID: 1778459925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_57
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ca65969dcb9d8c4f91683a1f02474e5
+      internalID: -782269545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_58
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6815f6bcbe983034a8c017838c52c8d6
+      internalID: 118419367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_59
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 106
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31ed20d1ed188924d8c422aad13fe0a3
+      internalID: -238373723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_60
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 73
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd6a133a63a06d745bf9dd35ad70503f
+      internalID: 1992411105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_62
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 73
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23997ea8ba2777b49947d858ca1e1791
+      internalID: 534754184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_64
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 73
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ff4ed8672a3d04bb564d9672184c3d
+      internalID: -2077321033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_66
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 73
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f5980aba75f0164fad04b04153563be
+      internalID: 1689320578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_71
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 92
+        width: 1
+        height: 3
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e27d15ce76c894697c9bd9c621168c
+      internalID: 99499770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Galaxian - Miscellaneous - General Sprites_83
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 81
+        width: 1
+        height: 3
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa8ce4f5e418b974fa163a9d6cca50c1
+      internalID: 2035193457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0b07a189bcb09d440b2c186ad7b32da6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":1.0,"y":0.0},"gridSpritePadding":{"x":1.0,"y":1.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Arcade - Galaxian - Miscellaneous - General Sprites_0: -8769888096807164821
+      Arcade - Galaxian - Miscellaneous - General Sprites_1: 922267390
+      Arcade - Galaxian - Miscellaneous - General Sprites_10: 1920350288
+      Arcade - Galaxian - Miscellaneous - General Sprites_100: 1567226030
+      Arcade - Galaxian - Miscellaneous - General Sprites_101: 1316909332
+      Arcade - Galaxian - Miscellaneous - General Sprites_102: -546987061
+      Arcade - Galaxian - Miscellaneous - General Sprites_103: -59765127
+      Arcade - Galaxian - Miscellaneous - General Sprites_104: -197319009
+      Arcade - Galaxian - Miscellaneous - General Sprites_105: -549015558
+      Arcade - Galaxian - Miscellaneous - General Sprites_106: 567696541
+      Arcade - Galaxian - Miscellaneous - General Sprites_107: 1119545868
+      Arcade - Galaxian - Miscellaneous - General Sprites_108: 1826899355
+      Arcade - Galaxian - Miscellaneous - General Sprites_109: 336118635
+      Arcade - Galaxian - Miscellaneous - General Sprites_11: -1422693092
+      Arcade - Galaxian - Miscellaneous - General Sprites_110: 1486760500
+      Arcade - Galaxian - Miscellaneous - General Sprites_111: -290843161
+      Arcade - Galaxian - Miscellaneous - General Sprites_112: -1944245795
+      Arcade - Galaxian - Miscellaneous - General Sprites_113: 239629364
+      Arcade - Galaxian - Miscellaneous - General Sprites_114: 240895648
+      Arcade - Galaxian - Miscellaneous - General Sprites_115: -1692682462
+      Arcade - Galaxian - Miscellaneous - General Sprites_116: 1481008919
+      Arcade - Galaxian - Miscellaneous - General Sprites_117: 1343981936
+      Arcade - Galaxian - Miscellaneous - General Sprites_118: -745872204
+      Arcade - Galaxian - Miscellaneous - General Sprites_119: 1124276813
+      Arcade - Galaxian - Miscellaneous - General Sprites_12: -527777033
+      Arcade - Galaxian - Miscellaneous - General Sprites_120: 346610022
+      Arcade - Galaxian - Miscellaneous - General Sprites_121: -1511517710
+      Arcade - Galaxian - Miscellaneous - General Sprites_122: -34369957
+      Arcade - Galaxian - Miscellaneous - General Sprites_123: 1579749990
+      Arcade - Galaxian - Miscellaneous - General Sprites_124: -758560549
+      Arcade - Galaxian - Miscellaneous - General Sprites_125: -1628949261
+      Arcade - Galaxian - Miscellaneous - General Sprites_126: -1471224636
+      Arcade - Galaxian - Miscellaneous - General Sprites_127: 647368924
+      Arcade - Galaxian - Miscellaneous - General Sprites_128: -819700694
+      Arcade - Galaxian - Miscellaneous - General Sprites_129: -2061501960
+      Arcade - Galaxian - Miscellaneous - General Sprites_13: -679648973
+      Arcade - Galaxian - Miscellaneous - General Sprites_130: 1198620043
+      Arcade - Galaxian - Miscellaneous - General Sprites_131: 250339786
+      Arcade - Galaxian - Miscellaneous - General Sprites_14: 367259616
+      Arcade - Galaxian - Miscellaneous - General Sprites_15: 1561357136
+      Arcade - Galaxian - Miscellaneous - General Sprites_16: -245458392
+      Arcade - Galaxian - Miscellaneous - General Sprites_17: 1948821822
+      Arcade - Galaxian - Miscellaneous - General Sprites_18: -531377364
+      Arcade - Galaxian - Miscellaneous - General Sprites_19: -1971946315
+      Arcade - Galaxian - Miscellaneous - General Sprites_2: 1029841625
+      Arcade - Galaxian - Miscellaneous - General Sprites_20: -65417968
+      Arcade - Galaxian - Miscellaneous - General Sprites_21: 1302683158
+      Arcade - Galaxian - Miscellaneous - General Sprites_22: 1134579624
+      Arcade - Galaxian - Miscellaneous - General Sprites_23: -1680194798
+      Arcade - Galaxian - Miscellaneous - General Sprites_24: -1377501337
+      Arcade - Galaxian - Miscellaneous - General Sprites_25: -1148029508
+      Arcade - Galaxian - Miscellaneous - General Sprites_26: -1145663852
+      Arcade - Galaxian - Miscellaneous - General Sprites_27: -87083929
+      Arcade - Galaxian - Miscellaneous - General Sprites_28: -465803056
+      Arcade - Galaxian - Miscellaneous - General Sprites_29: -595241042
+      Arcade - Galaxian - Miscellaneous - General Sprites_3: -539599906
+      Arcade - Galaxian - Miscellaneous - General Sprites_30: -1656208982
+      Arcade - Galaxian - Miscellaneous - General Sprites_31: 707413135
+      Arcade - Galaxian - Miscellaneous - General Sprites_32: -1453877956
+      Arcade - Galaxian - Miscellaneous - General Sprites_33: 1629401265
+      Arcade - Galaxian - Miscellaneous - General Sprites_34: -914887340
+      Arcade - Galaxian - Miscellaneous - General Sprites_35: 1172646297
+      Arcade - Galaxian - Miscellaneous - General Sprites_36: 923831470
+      Arcade - Galaxian - Miscellaneous - General Sprites_37: -28706763
+      Arcade - Galaxian - Miscellaneous - General Sprites_38: -1082979888
+      Arcade - Galaxian - Miscellaneous - General Sprites_39: 1116121515
+      Arcade - Galaxian - Miscellaneous - General Sprites_4: 1196417756
+      Arcade - Galaxian - Miscellaneous - General Sprites_40: -820964279
+      Arcade - Galaxian - Miscellaneous - General Sprites_41: 1123216171
+      Arcade - Galaxian - Miscellaneous - General Sprites_42: -1883656408
+      Arcade - Galaxian - Miscellaneous - General Sprites_43: 287182979
+      Arcade - Galaxian - Miscellaneous - General Sprites_44: 1723122401
+      Arcade - Galaxian - Miscellaneous - General Sprites_45: 992005273
+      Arcade - Galaxian - Miscellaneous - General Sprites_46: 1869909580
+      Arcade - Galaxian - Miscellaneous - General Sprites_47: -414141943
+      Arcade - Galaxian - Miscellaneous - General Sprites_48: 1010965334
+      Arcade - Galaxian - Miscellaneous - General Sprites_49: -1833768940
+      Arcade - Galaxian - Miscellaneous - General Sprites_5: -418812280
+      Arcade - Galaxian - Miscellaneous - General Sprites_50: -370211564
+      Arcade - Galaxian - Miscellaneous - General Sprites_51: 1669216355
+      Arcade - Galaxian - Miscellaneous - General Sprites_52: 583990223
+      Arcade - Galaxian - Miscellaneous - General Sprites_53: 1984441417
+      Arcade - Galaxian - Miscellaneous - General Sprites_54: -1990345870
+      Arcade - Galaxian - Miscellaneous - General Sprites_55: 934435252
+      Arcade - Galaxian - Miscellaneous - General Sprites_56: 1778459925
+      Arcade - Galaxian - Miscellaneous - General Sprites_57: -782269545
+      Arcade - Galaxian - Miscellaneous - General Sprites_58: 118419367
+      Arcade - Galaxian - Miscellaneous - General Sprites_59: -238373723
+      Arcade - Galaxian - Miscellaneous - General Sprites_6: -1374402956
+      Arcade - Galaxian - Miscellaneous - General Sprites_60: 1992411105
+      Arcade - Galaxian - Miscellaneous - General Sprites_61: 888763180
+      Arcade - Galaxian - Miscellaneous - General Sprites_62: 534754184
+      Arcade - Galaxian - Miscellaneous - General Sprites_63: -294644593
+      Arcade - Galaxian - Miscellaneous - General Sprites_64: -2077321033
+      Arcade - Galaxian - Miscellaneous - General Sprites_65: -1748322020
+      Arcade - Galaxian - Miscellaneous - General Sprites_66: 1689320578
+      Arcade - Galaxian - Miscellaneous - General Sprites_67: 794848260
+      Arcade - Galaxian - Miscellaneous - General Sprites_68: 1660973250
+      Arcade - Galaxian - Miscellaneous - General Sprites_69: 269261892
+      Arcade - Galaxian - Miscellaneous - General Sprites_7: 2133977437
+      Arcade - Galaxian - Miscellaneous - General Sprites_70: -1567335529
+      Arcade - Galaxian - Miscellaneous - General Sprites_71: 99499770
+      Arcade - Galaxian - Miscellaneous - General Sprites_72: 1848807904
+      Arcade - Galaxian - Miscellaneous - General Sprites_73: 1684884729
+      Arcade - Galaxian - Miscellaneous - General Sprites_74: -1944034040
+      Arcade - Galaxian - Miscellaneous - General Sprites_75: -828616050
+      Arcade - Galaxian - Miscellaneous - General Sprites_76: 37619164
+      Arcade - Galaxian - Miscellaneous - General Sprites_77: 550500089
+      Arcade - Galaxian - Miscellaneous - General Sprites_78: -1147871297
+      Arcade - Galaxian - Miscellaneous - General Sprites_79: 852146223
+      Arcade - Galaxian - Miscellaneous - General Sprites_8: -696967480
+      Arcade - Galaxian - Miscellaneous - General Sprites_80: 1576062281
+      Arcade - Galaxian - Miscellaneous - General Sprites_81: -2044310738
+      Arcade - Galaxian - Miscellaneous - General Sprites_82: -1127648590
+      Arcade - Galaxian - Miscellaneous - General Sprites_83: 2035193457
+      Arcade - Galaxian - Miscellaneous - General Sprites_84: 868491579
+      Arcade - Galaxian - Miscellaneous - General Sprites_85: 661353491
+      Arcade - Galaxian - Miscellaneous - General Sprites_86: 559582727
+      Arcade - Galaxian - Miscellaneous - General Sprites_87: -687718585
+      Arcade - Galaxian - Miscellaneous - General Sprites_88: 1552631348
+      Arcade - Galaxian - Miscellaneous - General Sprites_89: 212887494
+      Arcade - Galaxian - Miscellaneous - General Sprites_9: -1859647139
+      Arcade - Galaxian - Miscellaneous - General Sprites_90: 820978469
+      Arcade - Galaxian - Miscellaneous - General Sprites_91: -226887594
+      Arcade - Galaxian - Miscellaneous - General Sprites_92: 984904863
+      Arcade - Galaxian - Miscellaneous - General Sprites_93: 1218294341
+      Arcade - Galaxian - Miscellaneous - General Sprites_94: -1440474792
+      Arcade - Galaxian - Miscellaneous - General Sprites_95: -1729837304
+      Arcade - Galaxian - Miscellaneous - General Sprites_96: -659146312
+      Arcade - Galaxian - Miscellaneous - General Sprites_97: -1352267164
+      Arcade - Galaxian - Miscellaneous - General Sprites_98: 200165393
+      Arcade - Galaxian - Miscellaneous - General Sprites_99: 467679226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
