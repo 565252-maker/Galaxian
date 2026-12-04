@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
 public class UIScript : MonoBehaviour
@@ -35,13 +36,20 @@ public class UIScript : MonoBehaviour
         gameOver.gameObject.SetActive(false);
 
         highScore = PlayerPrefs.GetInt("HighScore", 0);
+
+        AudioManager.instance.StopMusic();
+        AudioManager.instance.PlayMusic(1);
     }
 
     // Update is called once per frame
     void Update()
     {
+      
+        
         lives = player.lives;
         DisplayLives(lives);
+        
+        
 
         if(score > highScore)
         {
@@ -82,7 +90,7 @@ public class UIScript : MonoBehaviour
                 
                 currentLives += 1;
             }
-            
+            AudioManager.instance.PlaySFX(4);
         }
 
         if(_lives < currentLives)
@@ -124,5 +132,12 @@ public class UIScript : MonoBehaviour
             }
             
         }
+    }
+
+    
+
+    public void Menu()
+    {
+        SceneManager.LoadScene("Main Menu");
     }
 }

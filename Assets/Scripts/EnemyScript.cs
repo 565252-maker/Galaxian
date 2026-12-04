@@ -217,7 +217,12 @@ public class EnemyScript : MonoBehaviour
                 }
                 else
                 {
-                    currentState = EnemyState.Returning;
+                    transform.position += Vector3.down * 0.005f;
+                    if(transform.position.y < -5)
+                    {
+                        currentState = EnemyState.Returning;
+                    }
+                    
                 }
 
 
@@ -354,6 +359,7 @@ public class EnemyScript : MonoBehaviour
                 gridManager.FindReinforcements(transform,this);
             }
             currentState = EnemyState.Diving;
+            AudioManager.instance.PlaySFX(3);
         }
         
     }
@@ -427,8 +433,8 @@ public class EnemyScript : MonoBehaviour
 
         anim.SetBool("isDead", true);
         currentState = EnemyState.Dead;
+        AudioManager.instance.PlaySFX(2);
 
-       
 
     }
 }

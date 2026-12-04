@@ -106,6 +106,7 @@ public class PlayerScript : MonoBehaviour
     {
         currentState = PlayerState.Dead;
         anim.SetBool("Dead", true);
+        AudioManager.instance.PlaySFX(1);
     }
 
     private void Respawn()
@@ -122,7 +123,7 @@ public class PlayerScript : MonoBehaviour
         }
         else
         {
-            print("Dead");
+            uI.Menu();
         }
     }
 

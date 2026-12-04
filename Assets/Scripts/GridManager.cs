@@ -38,6 +38,7 @@ public class GridManager : MonoBehaviour
         
 
         SpawnFormation();
+        AudioManager.instance.PlayMusic(2);
         difficulty = 0;
     }
 
@@ -88,6 +89,7 @@ public class GridManager : MonoBehaviour
             SpawnFormation();
             difficulty += 0.2f;
             diveCooldown = 5 - difficulty;
+            AudioManager.instance.PlayMusic(2);
         }
 
         if(currentProjectile == null)
