@@ -38,7 +38,9 @@ public class UIScript : MonoBehaviour
         highScore = PlayerPrefs.GetInt("HighScore", 0);
 
         AudioManager.instance.StopMusic();
+        AudioManager.instance.musicSource.loop = true;
         AudioManager.instance.PlayMusic(1);
+        
     }
 
     // Update is called once per frame

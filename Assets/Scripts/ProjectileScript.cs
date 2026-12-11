@@ -49,11 +49,15 @@ public class ProjectileScript : MonoBehaviour
 
     public void Launch()
     {
+        if(speed == 0)
+        {
+            AudioManager.instance.PlaySFX(0);
+        }
         speed = 7;
         transform.SetParent(null);
         rb.bodyType = RigidbodyType2D.Dynamic;
         boxCollider.enabled = true;
-        AudioManager.instance.PlaySFX(0);
+        
     }
 
     private bool ExtendedRayCollisionCheck(float xoffs, float yoffs, Vector2 direction)
